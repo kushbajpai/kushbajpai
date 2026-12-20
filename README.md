@@ -15,6 +15,7 @@ I turn ambiguous business problems into production systems. Over 13+ years in Fi
 | [**TalentLens**](https://github.com/kushbajpai/rag-resume-screener) | Evidence-first resume screening: hybrid BM25 + dense retrieval, cross-encoder reranking, grounded answers with citation guardrails, evals and PII/bias checks. Runs fully offline. | Python · FastAPI · ChromaDB · Docker |
 | [**Agents From Scratch**](https://github.com/kushbajpai/ai_agents) | Every agent abstraction hand-built (harness, tools, memory, RAG, evals), then rebuilt on LangGraph and smolagents. Runs with no API key. | Python · LangGraph · smolagents |
 | [**GenAI Everyday Apps**](https://github.com/kushbajpai/genai-everyday-apps) | Production-minded Claude apps with typed, schema-constrained output, built on two stacks. | Python/FastAPI · Java 21/Spring Boot |
+| [**Deal Pipeline**](https://github.com/kushbajpai/deals_pipeline_project) | Deal-flow tool for investment teams: Kanban pipeline, versioned IC memos, audit log and role-based access. | Python · FastAPI · React 19 · Docker |
 | [**Plate & Pace**](https://github.com/kushbajpai/plate-and-pace) | A live health tracker with AI-assisted logging from text, voice or photos. | HTML/JS · Supabase · GitHub Pages |
 | [**ShopAssist AI 2.0**](https://github.com/kushbajpai/ShopAssist-AI-2.0) | A recommendation chatbot that turns conversation into structured requirements with function calling. | Python · OpenAI · Pydantic · pytest |
 
