@@ -21,6 +21,8 @@ I turn ambiguous business problems into production systems. Over 13+ years in Fi
 | [**Plate & Pace**](https://github.com/kushbajpai/plate-and-pace) | A live health tracker with AI-assisted logging from text, voice or photos. | HTML/JS · Supabase · GitHub Pages |
 | [**ShopAssist AI 2.0**](https://github.com/kushbajpai/ShopAssist-AI-2.0) | A recommendation chatbot that turns conversation into structured requirements with function calling. | Python · OpenAI · Pydantic · pytest |
 
+ML & AI coursework from IIIT Bangalore × upGrad (regression, CNNs, RNNs, NLP, GANs and VAEs) is collected in [iiitb-ml-ai-portfolio](https://github.com/kushbajpai/iiitb-ml-ai-portfolio).
+
 More case studies, including enterprise work I can't open-source, are on my [portfolio](https://kushagrabajpai.lovable.app/).
 
 #### 🛠️ Tech I work with
