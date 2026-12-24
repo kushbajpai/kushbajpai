@@ -1,6 +1,6 @@
 ### Hi, I'm Kushagra Bajpai 👋
 
-**Forward Deployed Engineer & AI Solution Architect** · Mumbai, India
+**Applied AI Engineer & AI Solution Architect** · Mumbai, India
 
 I turn ambiguous business problems into production systems. Over 13+ years in FinTech and banking (Infosys for American Express, JPMorgan Chase, Morgan Stanley), I've built Java/Spring Boot and Python services, and I now take GenAI agents, RAG and similarity grounding from prototype to production in regulated environments.
 
@@ -35,4 +35,4 @@ More case studies, including enterprise work I can't open-source, are on my [por
 
 #### 📫 Get in touch
 
-Open to Forward Deployed Engineering, AI Solution Architecture and 0-to-1 production GenAI work. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/kushbajpai/).
+The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/kushbajpai/).
